@@ -1,3 +1,5 @@
+![Motors](Assets/pololu-motor.jpg)
+
 The motors are, according to the [lab page](https://anywiki.csc.kth.se/DD2425/doku.php?id=ras2017:motors), [Pololu Metal Gearmotors](https://www.pololu.com/product/2275/resources). Some relevant details from the specification are
 
 - 74.83:1 metal spur gearbox
